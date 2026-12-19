@@ -144,7 +144,14 @@ h3{
   border-radius: 10px;
   border-style: unset;
   font-size: larger;
-  font-family: Space-Mono-Regular;
+  font-family: 'Space-Mono-Regular';
+  font-weight: bold;
+}
+
+.bill-tip-percentage:hover{
+    background: var(--Green-400);
+    color: var(--Green-900);
+    cursor: pointer;
 }
 
 
@@ -184,6 +191,12 @@ h3{
   font-weight: bold;
   border-radius: 10px;
   border-style: unset;
+}
+
+.bill-reset:hover{
+  background: var(--Grey-50);
+  color: var(--Green-400);
+  cursor: pointer;   
 }
 
 .bill-input{
