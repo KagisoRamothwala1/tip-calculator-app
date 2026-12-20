@@ -154,12 +154,6 @@ h3{
     cursor: pointer;
 }
 
-
-.bill-people{
-
-}
-
-
 .bill-tip-custom{
 
 }
@@ -230,4 +224,32 @@ h3{
 @media (min-width: 800px){}
 
 /* DeskTop */
-@media (min-width: 1200px){}
+@media (min-width: 1200px){
+.bill-content {
+  display: grid;
+  grid-template-columns: repeat(3,0fr);
+  justify-content: center;
+  align-items: center;
+  background: var(--White);
+  border-radius: 20px;
+  width: 51rem;
+  height: 26rem;
+  gap: 22px;
+}
+
+.bill-people-tip-amount {
+  background: var(--Green-900);
+  height: 24rem;
+  width: 24rem;
+  border-radius: 10px;
+}
+
+.bill-people-tip-amount {
+  background: var(--Green-900);
+  height: 24rem;
+  width: 24rem;
+  border-radius: 10px;
+  margin-right: -29px;
+  margin-top: -9px;
+}
+}
