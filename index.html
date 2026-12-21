@@ -5,12 +5,16 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0"> <!-- displays site properly based on user's device -->
 
   <link rel="stylesheet" href="/Files/StyleSheets/CSS/Stylesheet.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@200..800&family=Roboto:ital,wght@0,100..900;1,100..900&family=Rubik:ital,wght@0,300..900;1,300..900&family=Space+Mono:ital,wght@0,400;0,700;1,400;1,700&display=swap" rel="stylesheet">
 
 
   <title> Kagiso Ramothwala | Tip Calculator App </title>
 
 </head>
 <body>
+
   <div class="bill-conatiner">
 
   <div class="header-container">
@@ -23,7 +27,10 @@
   <div class="bill-input">
     <p>Bill</p>
 
+    <div class="input-bill">
     <input type="text" class="bill-amount-input" placeholder="0">
+    <img src="/Files/images/Icons/icon-dollar.svg" class="input-img" alt="dollr-icon">
+    </div>
   </div>
     
   <div class="bill-tip">  
@@ -39,9 +46,13 @@
   </div>
     
    <p>Number of People</p>
+   <!-- <div class="error-msg">Can't Be Zero</div> -->
 
+   <div class="input-people">
     <input type="text" class="bill-tip-people-count" placeholder="5">
-    
+    <img src="/Files/images/Icons/icon-person.svg" class="input-img"  alt="person-icon">
+   </div>
+
   </div>
 
   <div class="bill-people-tip"> 
@@ -58,6 +69,7 @@
 
 
 </div>
+
 
   <script src="/Files/StyleSheets/JavaScript/stylesheet.js"></script>
   
