@@ -28,8 +28,10 @@
     <p>Bill</p>
 
     <div class="input-bill">
-    <input type="text" class="bill-amount-input" placeholder="0">
+      <div class="input-container">
     <img src="/Files/images/Icons/icon-dollar.svg" class="input-img" alt="dollr-icon">
+    <input type="text" class="bill-amount-input" placeholder="0">
+      </div>
     </div>
   </div>
     
@@ -41,7 +43,7 @@
     <button class="bill-tip-percentage">15%</button>
     <button class="bill-tip-percentage">25%</button>
     <button class="bill-tip-percentage">50%</button>
-    <input type="text" class="bill-tip-custom" placeholder="Custom">
+    <input type="text" type ="text"  id="input-tip" class="bill-tip-custom" placeholder="Custom">
     </div>
   </div>
     
@@ -49,21 +51,29 @@
    <!-- <div class="error-msg">Can't Be Zero</div> -->
 
    <div class="input-people">
-    <input type="text" class="bill-tip-people-count" placeholder="5">
+    <div class="input-container">
     <img src="/Files/images/Icons/icon-person.svg" class="input-img"  alt="person-icon">
-   </div>
+    <input type="text" class="bill-amount-input" placeholder="5">
+  </div>
+  </div>
 
   </div>
 
   <div class="bill-people-tip"> 
   <div class="bill-people-tip-amount"> 
+    <div class="Tip-info">
     <h2>Tip Amount</h2>
     <h3>/ person</h3>
+    </div>
+    <div class="tip-value">$4.27</div>
     
+    <div class="Tip-info">
     <h2>Total</h2>
     <h3>/ person</h3>
-    <button class="bill-reset">RESET</button>
+  </div>
+    <div class="tip-value">$32.70</div>    
   </div>  
+  <button class="bill-reset">RESET</button>
   </div>
   </div>
 
