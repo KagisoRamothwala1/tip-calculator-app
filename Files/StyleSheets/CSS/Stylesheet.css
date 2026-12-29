@@ -144,7 +144,7 @@ h3{
 }
 
 .bill-tip-percentage{
-  width: 11rem;
+  width: 10.5rem;
   height: 3rem;
   background: var(--Green-900);
   color: var(--White);
@@ -206,7 +206,7 @@ h3{
 .bill-tip-percentage-container{
   display: grid;
   grid-template-columns: repeat(2,1fr);
-  column-gap: 15px;
+  column-gap: 11px;
   row-gap: 16px;
   justify-items: center;
 }
@@ -238,13 +238,23 @@ h3{
   width: 88%;
 }
 
+.bill-people-tip{
+  background: var(--Green-900);
+  border-radius: 10px;
+  padding-bottom: 20px;
+  margin-top: 13px;
+}
+
 .bill-people-tip-amount{
-  width: 22rem;
+  width: 21rem;
   display: grid;
   grid-template-columns: repeat(2,1fr);
   justify-content: center;
   align-items: center;
   padding-left: 0.5rem;
+  row-gap: 22px;
+  padding-top: 22px;
+  padding-bottom: 22px;
 }
 
 .bill-tip-people{
@@ -285,7 +295,7 @@ font-size: 1.5rem;
 }
 
 .Tip-info{
-
+  margin-inline: 15px;
 }
 
 .input-container{
