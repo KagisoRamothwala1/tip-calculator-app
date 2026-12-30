@@ -213,8 +213,8 @@ h3{
 
 .bill-reset{
   height: 48px;
-  width: 21.9rem;
-  margin-inline: 7px;
+  width: 20.9rem;
+  margin-inline: 12px;
   background: var(--Green-400);
   color: var(--Green-900);
   font-size: large;
@@ -235,32 +235,29 @@ h3{
   flex-direction: column;
   align-items: start;
   justify-content: left;
-  width: 88%;
 }
 
 .bill-people-tip{
   background: var(--Green-900);
+  display: flex;
+  flex-direction: column;
   border-radius: 10px;
   padding-bottom: 20px;
   margin-top: 13px;
-}
-
-.bill-people-tip-amount{
-  width: 21rem;
-  display: grid;
-  grid-template-columns: repeat(2,1fr);
-  justify-content: center;
-  align-items: center;
-  padding-left: 0.5rem;
-  row-gap: 22px;
-  padding-top: 22px;
-  padding-bottom: 22px;
+  width: 22.9rem;
 }
 
 .bill-tip-people{
   background: var(--Green-900);
   border-radius: 10px;
   height: 13rem;
+}
+
+.bill-people-tip-amount{
+  display: grid;
+  grid-template-columns: repeat(2,1fr);
+  margin: 30px 22px 18px 13px;
+  grid-row-gap: 32px;
 }
 
 /* .bill-tip-people-count{
@@ -322,7 +319,7 @@ font-size: 1.5rem;
 @media (min-width: 1200px){
 .bill-content {
   display: grid;
-  grid-template-columns: repeat(3,0fr);
+  grid-template-columns: repeat(2,0fr);
   justify-content: center;
   align-items: center;
   background: var(--White);
@@ -332,19 +329,35 @@ font-size: 1.5rem;
   gap: 22px;
 }
 
-.bill-people-tip-amount {
-  background: var(--Green-900);
-  height: 24rem;
-  width: 24rem;
-  border-radius: 10px;
+.bill-structure {
+  width: 22.7rem;
+  margin-top: -21px;
 }
 
-.bill-people-tip-amount {
-  background: var(--Green-900);
-  height: 24rem;
-  width: 24rem;
+.bill-people-tip{
+  height: 20rem;
+  width: 23rem;
   border-radius: 10px;
-  margin-right: -29px;
-  margin-top: -9px;
+  margin: 0;
+  justify-content: normal;
+}
+
+  .bill-people-tip-amount {
+    display: grid;
+    grid-template-columns: repeat(2,1fr);
+    column-gap: 2rem;
+  }
+
+  .bill-tip-percentage-container{
+    row-gap: 10px;
+  }
+
+  .bill-reset {
+    margin-top: 96px;
+    height: 52px;
+  }
+
+.tip-value{
+  margin-inline: 21px;
 }
 }
